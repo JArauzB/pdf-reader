@@ -1,0 +1,10 @@
+requests
+pdfplumber
+pymupdf
+tika
+pytesseract
+easyocr
+python-docx
+python-pptx
+pdf2image
+Pillow
